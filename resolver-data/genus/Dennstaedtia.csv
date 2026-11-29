@@ -73,7 +73,7 @@
 "wfo-0001112107","wfo-0001112095","synonym","Dennstaedtia erosa (Kunze) T.Moore","Dennstaedtia erosa"
 "wfo-0001112108","wfo-0001109568","synonym","Dennstaedtia orbignyana Kuhn","Dennstaedtia orbignyana"
 "wfo-0001112109",NA,"accepted","Dennstaedtia arborescens (Willd.) Maxon","Dennstaedtia arborescens"
-"wfo-0001112116","wfo-0001112109","synonym","Dennstaedtia concinna (Hook.) T.Moore","Dennstaedtia concinna"
+"wfo-0001112116",NA,"accepted","Dennstaedtia concinna (C. Presl) T.Moore","Dennstaedtia concinna"
 "wfo-0001112120","wfo-0001112109","synonym","Dennstaedtia pavonii (Hook.) T.Moore","Dennstaedtia pavonii"
 "wfo-0001112122",NA,"accepted","Dennstaedtia mathewsii (Hook.) C.Chr.","Dennstaedtia mathewsii"
 "wfo-0001112123",NA,"accepted","Dennstaedtia sprucei T.Moore","Dennstaedtia sprucei"
@@ -186,3 +186,4 @@
 "wfo-1000074371","wfo-0000140869","synonym","Dennstaedtia articulata Rosenst.","Dennstaedtia articulata"
 "wfo-1000074790","wfo-0001111450","synonym","Dennstaedtia lambertieana (J.Rémy) Christ","Dennstaedtia lambertieana"
 "wfo-1200107171","wfo-1000044502","synonym","Dennstaedtia wilfordii (T.Moore) Koidz. ex Tagawa","Dennstaedtia wilfordii"
+"wfo-1200133420",NA,"unchecked","Dennstaedtia hirsuta var. bipinnata (H.Ito) Tagawa","Dennstaedtia hirsuta var. bipinnata"
