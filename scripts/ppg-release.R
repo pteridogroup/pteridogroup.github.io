@@ -5,7 +5,19 @@
 # GitHub and Zenodo occasionally fail on the first try; retry (as in ppg.qmd).
 fetch_json <- function(url, tries = 5, pause = 5) {
   for (i in seq_len(tries)) {
-    result <- tryCatch(jsonlite::fromJSON(url), error = function(e) e)
+    result <- tryCatch(
+      {
+        token <- Sys.getenv("GITHUB_TOKEN")
+        if (nzchar(token) && grepl("^https://api\\.github\\.com/", url)) {
+          # Authenticated requests avoid the 403 rate limit on shared CI IPs
+          con <- url(url, headers = c(Authorization = paste("Bearer", token)))
+          jsonlite::fromJSON(con)
+        } else {
+          jsonlite::fromJSON(url)
+        }
+      },
+      error = function(e) e
+    )
     if (!inherits(result, "error")) {
       return(result)
     }
