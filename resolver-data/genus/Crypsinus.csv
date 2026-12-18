@@ -89,7 +89,7 @@
 "wfo-0001107260","wfo-0001035980","synonym","Crypsinus yakushimensis (Makino) Tagawa","Crypsinus yakushimensis"
 "wfo-0001110914","wfo-0000150285","synonym","Crypsinus induratus (Baker) Parris","Crypsinus induratus"
 "wfo-0001115239","wfo-1200009233","synonym","Crypsinus montanus Sledge","Crypsinus montanus"
-"wfo-0001115870","wfo-0001035158","synonym","Crypsinus banaensis (C.Chr.) Hett.","Crypsinus banaensis"
+"wfo-0001115870","wfo-1000097527","synonym","Crypsinus banaensis (C.Chr.) Hett.","Crypsinus banaensis"
 "wfo-0001115935","wfo-0000150268","synonym","Crypsinus albidosquamatus (Blume) Copel.","Crypsinus albidosquamatus"
 "wfo-0001115936","wfo-0000150338","synonym","Crypsinus taeniatus (Sw.) Copel.","Crypsinus taeniatus"
 "wfo-0001115937","wfo-0000150331","synonym","Crypsinus stenophyllus (Blume) Holttum","Crypsinus stenophyllus"
@@ -186,3 +186,4 @@
 "wfo-1200107079","wfo-0000150338","synonym","Crypsinus taeniatus subsp. palmatus (Blume) C.Chr.","Crypsinus taeniatus subsp. palmatus"
 "wfo-1000075055",NA,"accepted","Selliguea tamdaoensis (V.N.Tu) R.Kr.Singh & V.K.Rawat","Selliguea tamdaoensis"
 "wfo-1200144180",NA,"unchecked","Crypsinus taeniatus var. palmatus (Blume) Devol & C.M.Kuo","Crypsinus taeniatus var. palmatus"
+"wfo-1000097527",NA,"accepted","Selliguea banaensis (C.Chr.) B.Y.Sun & I.C.Hwang","Selliguea banaensis"

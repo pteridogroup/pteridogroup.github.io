@@ -1,6 +1,6 @@
 "taxonID","acceptedNameUsageID","taxonomicStatus","scientificName","canonical"
 "wfo-0000147883","wfo-0000150261","synonym","Apalophlebia splendens C.Presl","Apalophlebia splendens"
-"wfo-0000150261",NA,"accepted","Pyrrosia splendens (Presl) Ching","Pyrrosia splendens"
+"wfo-0000150261",NA,"accepted","Pyrrosia splendens (C.Presl) Ching","Pyrrosia splendens"
 "wfo-0001035558","wfo-0001115647","synonym","Apalophlebia venosa C.Presl","Apalophlebia venosa"
 "wfo-0001115647",NA,"accepted","Pyrrosia stigmosa (Sw.) Ching","Pyrrosia stigmosa"
 "wfo-0001117821",NA,"accepted","Pyrrosia flocculosa (D.Don) Ching","Pyrrosia flocculosa"
