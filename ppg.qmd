@@ -77,7 +77,13 @@ This classification below only displays accepted names at the rank of genus and 
 You may also access the data through [Rhakhis](https://list.worldfloraonline.org/rhakhis) (live data) or [World Flora Online (WFO)](https://wfoplantlist.org) (biannual snapshots).
 For more information about WFO, see [here](wfo.qmd).
 
-If you use PPG for your research, please cite it including the version number and DOI. The current version is PPG `r tag` ([DOI: `r zenodo$doi`](`r zenodo$links$doi`)).
+If you use PPG for your research, please cite the PPG II paper:
+
+> Pteridophyte Phylogeny Group II (2026) An update of the Pteridophyte Phylogeny Group classification for extant ferns and lycophytes: PPG II. *Taxon* 76(1): e70240. <https://doi.org/10.1002/tax.70240>
+
+Please note that PPG II was published online 28 December 2026, but is included in the February 2027 issue.
+
+Please also cite the version of the data that you used, including the version number and DOI. The current version is PPG `r tag` ([DOI: `r zenodo$doi`](`r zenodo$links$doi`)). The classification is updated regularly, so the current version may differ from the one described in the paper.
 
 See the [Project Guidelines](guidelines.qmd#versioning) for details on versioning.
 

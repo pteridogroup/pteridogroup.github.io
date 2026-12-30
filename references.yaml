@@ -14,3 +14,17 @@ references:
   title: A community-derived classification for extant lycophytes and ferns
   type: article-journal
   volume: '54'
+
+- id: ppg2026
+  author:
+    - literal: Pteridophyte Phylogeny Group II
+  citation-key: PteridophytePhylogenyGroupII2026
+  container-title: Taxon
+  DOI: 10.1002/tax.70240
+  issue: '1'
+  issued:
+    - year: 2026
+  page: e70240
+  title: 'An update of the Pteridophyte Phylogeny Group classification for extant ferns and lycophytes: PPG II'
+  type: article-journal
+  volume: '76'

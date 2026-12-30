@@ -5,6 +5,16 @@ toc: false
 
 This the homepage of the **Pteridophyte Phylogeny Group (PPG)**, a community of scientists who maintain a taxonomic classification of pteridophytes (ferns and lycophytes).
 
+::: {.callout-note appearance="simple"}
+## PPG II is published
+
+The updated classification, **PPG II**, is now out in *Taxon*:
+
+Pteridophyte Phylogeny Group II (2026) An update of the Pteridophyte Phylogeny Group classification for extant ferns and lycophytes: PPG II. *Taxon* 76(1): e70240. <https://doi.org/10.1002/tax.70240>
+
+Please note that PPG II was published online 28 December 2026, but is included in the February 2027 issue.
+:::
+
 All discussion of taxonomic proposals is hosted publicly on [GitHub](https://github.com/pteridogroup/ppg/). For more information, please see the [Guide to GitHub for PPG](github.qmd).
 
 ## Participation
@@ -16,6 +26,7 @@ Anybody is welcome to participate. Please read [the project guidelines](guidelin
 ## Quick links
 
 - [PPG Taxonomy](ppg.qmd)
+- [PPG II paper](https://doi.org/10.1002/tax.70240)
 - [Propose a taxonomic change](https://github.com/pteridogroup/ppg/issues/new?assignees=&labels=taxonomic+proposal&template=taxonomic-proposal.yml)
 - [Browse taxonomic proposals](https://github.com/pteridogroup/ppg/issues)
 - [Browse general discussions](https://github.com/pteridogroup/ppg/discussions)
