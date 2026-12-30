@@ -130,6 +130,10 @@ div.csl-indent {
  <span class="dropdown-text">World Flora Online</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="./people.html">
+ <span class="dropdown-text">People</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./coc.html">
  <span class="dropdown-text">Code of Conduct</span></a>
   </li>  
@@ -199,25 +203,16 @@ div.csl-indent {
    
   <ul>
   <li><a href="#overview-and-philosophy" id="toc-overview-and-philosophy" class="nav-link active" data-scroll-target="#overview-and-philosophy">Overview and philosophy</a></li>
-  <li><a href="#relevant-websites" id="toc-relevant-websites" class="nav-link" data-scroll-target="#relevant-websites">Relevant Websites</a></li>
-  <li><a href="#phase-one" id="toc-phase-one" class="nav-link" data-scroll-target="#phase-one">Phase One</a>
+  <li><a href="#taxonomic-decision-making-process-genus-and-higher" id="toc-taxonomic-decision-making-process-genus-and-higher" class="nav-link" data-scroll-target="#taxonomic-decision-making-process-genus-and-higher">Taxonomic decision-making process: genus and higher</a>
   <ul class="collapse">
-  <li><a href="#intended-products" id="toc-intended-products" class="nav-link" data-scroll-target="#intended-products">Intended products</a></li>
   <li><a href="#github-interface-for-communication-and-coordination" id="toc-github-interface-for-communication-and-coordination" class="nav-link" data-scroll-target="#github-interface-for-communication-and-coordination">GitHub interface for communication and coordination</a></li>
   <li><a href="#guidelines-for-effective-proposals" id="toc-guidelines-for-effective-proposals" class="nav-link" data-scroll-target="#guidelines-for-effective-proposals">Guidelines for effective proposals</a></li>
   <li><a href="#guidelines-for-effective-discussion" id="toc-guidelines-for-effective-discussion" class="nav-link" data-scroll-target="#guidelines-for-effective-discussion">Guidelines for effective discussion</a></li>
   <li><a href="#voting" id="toc-voting" class="nav-link" data-scroll-target="#voting">Voting</a></li>
-  <li><a href="#data-sources" id="toc-data-sources" class="nav-link" data-scroll-target="#data-sources">Data sources</a></li>
   </ul></li>
-  <li><a href="#phase-two" id="toc-phase-two" class="nav-link" data-scroll-target="#phase-two">Phase Two</a>
-  <ul class="collapse">
-  <li><a href="#intended-products-1" id="toc-intended-products-1" class="nav-link" data-scroll-target="#intended-products-1">Intended products</a></li>
-  <li><a href="#process" id="toc-process" class="nav-link" data-scroll-target="#process">Process</a></li>
-  </ul></li>
+  <li><a href="#taxonomic-decision-making-process-species-and-below" id="toc-taxonomic-decision-making-process-species-and-below" class="nav-link" data-scroll-target="#taxonomic-decision-making-process-species-and-below">Taxonomic decision-making process: species and below</a></li>
   <li><a href="#versioning" id="toc-versioning" class="nav-link" data-scroll-target="#versioning">Versioning</a></li>
-  <li><a href="#reference-library" id="toc-reference-library" class="nav-link" data-scroll-target="#reference-library">Reference Library</a></li>
   <li><a href="#code-of-conduct" id="toc-code-of-conduct" class="nav-link" data-scroll-target="#code-of-conduct">Code of Conduct</a></li>
-  <li><a href="#coordinating-committee" id="toc-coordinating-committee" class="nav-link" data-scroll-target="#coordinating-committee">Coordinating committee</a></li>
   </ul>
 </nav>
     </div>
@@ -227,7 +222,6 @@ div.csl-indent {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Project Guidelines</h1>
-<p class="subtitle lead">or, <em>Guidelines for the formulation of the PPG II (and onwards) classification of extant ferns and lycophytes</em></p>
 </div>
 
 
@@ -248,6 +242,12 @@ div.csl-indent {
     </div>
   </div>
   
+    <div>
+    <div class="quarto-title-meta-heading">Modified</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">December 30, 2026</p>
+    </div>
+  </div>
     
   </div>
   
@@ -258,36 +258,25 @@ div.csl-indent {
 
 <section id="overview-and-philosophy" class="level2">
 <h2 class="anchored" data-anchor-id="overview-and-philosophy">Overview and philosophy</h2>
-<p>The PPG I <span class="citation" data-cites="ppg2016">(<a href="#ref-ppg2016" role="doc-biblioref">2016</a>)</span> classification has been a valuable resource for users of fern and lycophyte taxonomy, including researchers, professionals, and members of the general public. However, we have made considerable gains in our understanding of fern and lycophyte systematics since 2016, and so an update is warranted. This update will occur in two phases. In <strong><a href="#phase-one">Phase One</a></strong> we will aim to develop an updated fern and lycophyte classification at the rank of genus and above—this is effectively a direct update to PPG I. In <strong><a href="#phase-two">Phase Two</a></strong>, the plan for which is still being developed, we will expand our classification to include the species rank—at the end of this phase we aim to have a classification that includes a full list of extant fern and lycophyte species.</p>
-<p>As with the original PPG, we aspire to be inclusive, community-driven, and consensus-oriented. <strong>Monophyly is a primary criterion for taxon acceptance</strong>; non-monophyletic taxa may be recognized (and flagged as such) when no exclusively monophyletic treatment is available (e.g., taxa that have not been subject to phylogenetic analysis, etc.).</p>
-<p>Based on our experiences with PPG I, and due to the greatly expanded scope of PPG II, we are opting for some changes to our process. First and foremost, <strong>we are moving our discussion and proposal platform away from deliberation over email to a PPG-wide GitHub-based platform</strong> (described <a href="#github-interface-for-communication-and-coordination">below</a>; see also the <a href="https://pteridogroup.github.io/github.html">GitHub Guide</a>). This platform will allow all PPG members to contribute to any discussion or proposal, and will archive those discussions in perpetuity. Secondly, in conjunction with this new platform, we are moving away from the committee-based model<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> (each committee made a proposal for the classification of their focal taxon, and those proposals were then voted upon by the full PPG community). Instead, <strong>each proposal will have a period of open discussion, and then we will have a direct vote by the PPG membership</strong>: proposals will be adopted if at least ⅔ of the votes are in favor.</p>
+<p>The goal of PPG is to provide a classification of ferns and lycophytes based on the consensus of the scientists who study them. It is for anyone who needs a reliable source of such information, including researchers, conservationists, local botanists, curators, teachers, horticulturists, and the general public.</p>
+<p>The first PPG classification, PPG I, was published in 2016 and treated taxa at the level of genus and higher <span class="citation" data-cites="ppg2016">(<a href="#ref-ppg2016" role="doc-biblioref">Pteridophyte Phylogeny Group I 2016</a>)</span>. PPG was then updated 10 years later with PPG II, which treats all taxa, including species <span class="citation" data-cites="ppg2026">(<a href="#ref-ppg2026" role="doc-biblioref">Pteridophyte Phylogeny Group II 2026</a>)</span>.</p>
+<p>Starting with PPG II, additional, incremental updates are being made on a much faster timescale (see <a href="#versioning">Versioning</a>), so users can expect to have access to the most up-to-date version of the taxonomy within, e.g., days to weeks instead of years.</p>
+<p>Taxonomic decisions are made by the community in one of two ways depending on taxonomic rank: decisions at the rank of genus and above are made by community-wide vote; decisions at the rank of species and below are made by the community member(s) responsible for the genus the species belongs to (<a href="./curators.html">Curators</a>). The taxonomic decision-making process is <strong>ongoing</strong>; as long as new names are being published, PPG will consider them for use in our classification.</p>
 </section>
-<section id="relevant-websites" class="level2">
-<h2 class="anchored" data-anchor-id="relevant-websites">Relevant Websites</h2>
-<ul>
-<li><p><a href="https://pteridogroup.github.io">The PPG website</a> provides documentation about the maintenance of PPG and serves as a <a href="./ppg.html">user-friendly portal to the data</a>.</p></li>
-<li><p><a href="https://github.com/pteridogroup/ppg">The PPG GitHub repo</a> houses the <a href="https://github.com/pteridogroup/ppg/releases">raw data</a> and is used as a forum for discussing <a href="https://github.com/pteridogroup/ppg/issues">taxonomic proposals</a>.</p></li>
-<li><p><a href="https://about.worldfloraonline.org/">World Flora Online (WFO)</a> provides an interface to edit the data, <a href="https://list.worldfloraonline.org/rhakhis/ui/index.html">Rhakhis</a>. For more information, see the <a href="./wfo.html">World Flora Online section</a>.</p></li>
-</ul>
-</section>
-<section id="phase-one" class="level2">
-<h2 class="anchored" data-anchor-id="phase-one">Phase One</h2>
-<p>The goal of Phase One is to update the PPG I <span class="citation" data-cites="ppg2016">(<a href="#ref-ppg2016" role="doc-biblioref">2016</a>)</span> genus-and-above classification of ferns and lycophytes.</p>
-<section id="intended-products" class="level3">
-<h3 class="anchored" data-anchor-id="intended-products">Intended products</h3>
-<p>The primary product of Phase One will be a peer-reviewed publication (PPG II) with all PPG contributors included as authors, similar to PPG I <span class="citation" data-cites="ppg2016">(<a href="#ref-ppg2016" role="doc-biblioref">2016</a>)</span>. This publication will also include elements of Phase Two, such as an online supplement providing the data in a standard format (<a href="https://dwc.tdwg.org/terms/#taxon">Darwin Core</a>). In addition to a different <a href="#voting">decision-making process</a>, this publication will differ from PPG I <span class="citation" data-cites="ppg2016">(<a href="#ref-ppg2016" role="doc-biblioref">2016</a>)</span> in that we will explicitly discuss minority opinions (defined as those with at least ⅙ votes against).</p>
-</section>
+<section id="taxonomic-decision-making-process-genus-and-higher" class="level2">
+<h2 class="anchored" data-anchor-id="taxonomic-decision-making-process-genus-and-higher">Taxonomic decision-making process: genus and higher</h2>
 <section id="github-interface-for-communication-and-coordination" class="level3">
 <h3 class="anchored" data-anchor-id="github-interface-for-communication-and-coordination">GitHub interface for communication and coordination</h3>
-<p>PPG II will be constructed communally using the online hosting service GitHub, which will provide all PPG members the opportunity to make proposals and to comment on them, and will additionally archive all proposals and discussion in perpetuity. GitHub is easy to use, the only requirement being that each participant needs to create a free account; detailed instructions are available in the <a href="https://pteridogroup.github.io/github.html#setup">GitHub Guide</a>. If any PPG members are not comfortable participating in this format, they can send proposals to any of the <a href="#coordinating-committee">PPG coordinators</a>, who can then post that proposal on their behalf.</p>
-<p>There are two primary activities supported by our PPG GitHub site: 1) A <a href="https://github.com/pteridogroup/ppg/discussions">discussion forum</a>, for the discussion of any matter pteridophyte-related, including PPG organization, etc; 2) A <a href="https://github.com/pteridogroup/ppg/issues">proposal forum</a> (known as “Issues” in GitHub parlance), where anyone can propose a modification to the PPG I classification, and where those proposals can then be discussed. Voting on proposals will happen after the discussion period, via a Google Forms survey circulated on the PPG mailing list.</p>
+<p>PPG uses the online hosting service <a href="https://github.com/">GitHub</a> to make taxonomic proposals and to comment on them, and to archive all proposals and discussion in perpetuity. The only requirement to use GitHub is a free account; detailed instructions are available in the <a href="https://pteridogroup.github.io/github.html#setup">GitHub Guide</a>. If any PPG members are not comfortable participating in this format, they can send proposals to any of the <a href="./people.html#coordinating-committee">PPG coordinators</a>, who can then post that proposal on their behalf.</p>
+<p>There are two primary activities supported by our PPG GitHub site: 1) A <a href="https://github.com/pteridogroup/ppg/discussions">discussion forum</a>, for the discussion of any matter pteridophyte-related, including PPG organization, etc; 2) A <a href="https://github.com/pteridogroup/ppg/issues">proposal forum</a> (known as “Issues” in GitHub parlance), where anyone can propose a modification to the PPG classification, and where those proposals can then be discussed. Voting on proposals happens after the discussion period, via a Google Forms survey circulated on the PPG mailing list.</p>
 </section>
 <section id="guidelines-for-effective-proposals" class="level3">
 <h3 class="anchored" data-anchor-id="guidelines-for-effective-proposals">Guidelines for effective proposals</h3>
-<p>Much of the success of Phase One will depend on PPG members making clear and informative proposals. For example, we want to avoid a set of similar proposals that differ only in their argumentation while proposing the same or similar changes. With that goal in mind, please follow these guidelines (<strong>if a proposal does not meet at least the first two guidelines below it may be removed from consideration without a vote</strong>):</p>
+<p>Much of the success of PPG depends on PPG members making clear and informative proposals. For example, we want to avoid a set of similar proposals that differ only in their argumentation while proposing the same or similar changes. With that goal in mind, please follow these guidelines (<strong>if a proposal does not meet at least the first two guidelines below it may be removed from consideration without a vote</strong>):</p>
 <ol type="1">
-<li><strong>Any higher-level taxon (genus and above) proposed for recognition needs to be published</strong> (taxa “in press”, etc., are not allowed). Similarly, all supporting studies should be published. For example, if one is advocating for a name change based upon the non-monophyly of a taxon recognized in PPG I <span class="citation" data-cites="ppg2016">(<a href="#ref-ppg2016" role="doc-biblioref">2016</a>)</span>, the phylogeny demonstrating non-monophyly needs to be published.</li>
-<li><strong>Each proposal should take PPG I <span class="citation" data-cites="ppg2016">(<a href="#ref-ppg2016" role="doc-biblioref">2016</a>)</span> as the starting point</strong> (i.e., only <em>changes</em> to PPG I should be proposed).</li>
+<li><strong>Any taxon proposed for recognition needs to be validly published following the International Code of Nomenclature for Algae, Fungi, and Plants</strong> (taxa “in press”, etc., are not allowed). Similarly, all supporting studies should be published. For example, if one is advocating for a name change based upon the non-monophyly of a currently recognized taxon, the phylogeny demonstrating non-monophyly needs to be published.</li>
+<li><strong>Each proposal should take the <a href="./ppg.html">most recent PPG release</a> as the starting point</strong> (i.e., only <em>changes</em> to the current version of PPG should be proposed).</li>
+<li><strong>Monophyly is a primary criterion for taxon acceptance.</strong> Non-monophyletic taxa are only recognized (and flagged as such) when no exclusively monophyletic treatment is available (e.g., taxa that have not been subject to phylogenetic analysis, etc.).</li>
 <li>Proposals to recognize nothotaxa should only be made if the parent taxa are already recognized.</li>
 <li>Each proposal should be cohesive and self-contained—try to avoid compound proposals where possible. Proposing a different set of genera within a family, for example, would be appropriate because the new generic circumscriptions depend on each other. However, proposing the recognition of two unrelated generic treatments should be done with two separate proposals.</li>
 <li>Anyone is welcome to make a proposal for any taxon, but it would be collegial to allow the researchers most closely associated with the name change “first dibs”, so to speak. These people are also probably in the best position to write a comprehensive proposal.</li>
@@ -307,80 +296,45 @@ div.csl-indent {
 </section>
 <section id="voting" class="level3">
 <h3 class="anchored" data-anchor-id="voting">Voting</h3>
-<p>After each proposal has been available for discussion for one month, a vote will be taken. This vote will only be available to PPG members (people on the PPG mailing list), and will be administered with Google Forms (for those unable to access Google Forms a separate ballot will be sent by email). Voting will commence on the 1st of the month following the discussion period and close on the last day of that month. After each vote, the final results will be posted to the proposal, and the vote itself will be archived. All proposals receiving &gt;⅔ of the votes will be deemed accepted by the PPG community.</p>
-</section>
-<section id="data-sources" class="level3">
-<h3 class="anchored" data-anchor-id="data-sources">Data sources</h3>
-<p>Our initial database is based on Michael Hassler’s <a href="https://www.worldplants.de/world-ferns/ferns-and-lycophytes-list">World Ferns</a> list (thank you Michael!). Joel Nitta <a href="https://github.com/pteridogroup/ppg-import">has written a script</a> that converts this list into Darwin Core format. Note that this database includes various changes relative to PPG I <span class="citation" data-cites="ppg2016">(<a href="#ref-ppg2016" role="doc-biblioref">2016</a>)</span> made by Michael, but none of these will be considered official until they have been approved via the process outlined <a href="#voting">above</a>.</p>
-<p>As of 2025-06, the data have been imported into <a href="https://about.worldfloraonline.org/">World Flora Online</a> and are maintained using their online taxonomic database editor, <a href="https://list.worldfloraonline.org/rhakhis/ui/index.html">Rhakhis</a>.</p>
+<p>After each proposal has been available for discussion for one month, a vote will be taken. This vote will only be available to PPG members (people on the PPG mailing list), and will be administered with Google Forms (for those unable to access Google Forms a separate ballot will be sent by email). Voting will commence on the 1st of the month following the discussion period and close on the last day of that month. After each vote, the final results will be posted to the proposal, and the vote itself will be archived. All proposals receiving at least ⅔ of the votes will be deemed accepted by the PPG community.</p>
 </section>
 </section>
-<section id="phase-two" class="level2">
-<h2 class="anchored" data-anchor-id="phase-two">Phase Two</h2>
-<p>The major difference between Phase One and Phase Two is that Phase One is at the genus (and higher) level, whereas Phase Two is at the species (and higher) level<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>.</p>
-<p>Note that the proposal and voting process initiated during Phase One will continue indefinitely, regardless of the start of Phase Two.</p>
-<section id="intended-products-1" class="level3">
-<h3 class="anchored" data-anchor-id="intended-products-1">Intended products</h3>
-<p>The primary product of Phase Two will be a database of species for each of the higher taxa recognized as a result of Phase One. In addition, we anticipate one other paper, led by Joel Nitta, describing the bioinformatic tools that we will use in the production of PPG II.</p>
-</section>
-<section id="process" class="level3">
-<h3 class="anchored" data-anchor-id="process">Process</h3>
-<p>We anticipate that the number of taxonomic changes needed at the species level will far exceed the amount that can be reasonably debated and voted upon by the whole PPG community as was done during Phase I.</p>
-<p>Therefore, during Phase II, PPG members will adopt individual taxa (e.g., genera) with which they have expertise and take on responsibility for maintaining the species-level data for those taxa.</p>
-<p>All editing of the data will take place on <a href="./wfo.html">World Flora Online</a>’s online taxonomic database editing system, <a href="https://list.worldfloraonline.org/rhakhis/ui/index.html">Rhakhis</a>.</p>
-<p>If you wish to participate in Phase II, please see the <a href="./curators.html">Curator’s Guide</a>.</p>
-</section>
+<section id="taxonomic-decision-making-process-species-and-below" class="level2">
+<h2 class="anchored" data-anchor-id="taxonomic-decision-making-process-species-and-below">Taxonomic decision-making process: species and below</h2>
+<p>The number of taxonomic changes needed at the species level far exceeds the number that can be reasonably debated and voted upon by the whole PPG community.</p>
+<p>Therefore, PPG members adopt individual taxa (e.g., genera) with which they have expertise and take on responsibility for maintaining the species-level data for those taxa; these members are referred to as “Curators”. If Curators disagree about a species-level treatment and cannot resolve it through discussion, the decision is put to a community-wide <a href="#voting">vote</a>.</p>
+<p>All editing of the data takes place on <a href="./wfo.html">World Flora Online</a>’s online taxonomic database editing system, <a href="https://list.worldfloraonline.org/rhakhis/ui/index.html">Rhakhis</a>.</p>
+<p>If you wish to help maintain the species-level data, please see the <a href="./curators.html">Curator’s Guide</a>.</p>
 </section>
 <section id="versioning" class="level2">
 <h2 class="anchored" data-anchor-id="versioning">Versioning</h2>
-<p>We anticipate ongoing updates to the taxonomic database. Therefore, rather than release a major new PPG (e.g., PPG 3, PPG 4, etc.) only every few years, <a href="https://semver.org/">semantic versioning</a> will be used to release updates on a more frequent and granular scale. Versioning will follow a numbering scheme with three digits (e.g., v1.0.0) where changes below genus will be increments of the last digit (e.g., v1.0.1), changes at intermediate levels (genus to order) will be the middle digit (e.g., v1.1.0), and dramatic changes (order or higher, or a completely different data format) will be the first digit (e.g., v2.0.0).</p>
-<p>PPG v1.0.0 is something of an exception to the above. This refers to the data as specified in PPG I <span class="citation" data-cites="ppg2016">(<a href="#ref-ppg2016" role="doc-biblioref">2016</a>)</span>, and we have no intention of issuing changes within v1 (e.g., v1.1.0). Rather, the next update will be v2.0.0, to be released at the completion of <a href="#phase-one">Phase One</a>.</p>
-<p>“PPG I”, “PPG II”, etc. can be used to refer to any version starting with that first digit (e.g., v1.0.0, v2.0.0, respectively). However, it will be preferable in publications to reference the exact version number (and DOI) for a given version of the data (e.g., “PPG v2.1.0” instead of “PPG II”).</p>
-<p>The database maintainer (currently Joel Nitta) will be in charge of issuing updates. The PPG community will be notified before any major updates. Only changes that have been approved by the voting system will be included in updates. A DOI will be provided for each version via <a href="https://zenodo.org/">Zenodo</a>.</p>
-</section>
-<section id="reference-library" class="level2">
-<h2 class="anchored" data-anchor-id="reference-library">Reference Library</h2>
-<p>A <a href="https://www.zotero.org/groups/5043626/pteridogroup/library">Zotero library</a> is being maintained to store references relevant to PPG. If you are interested in helping to maintain the reference library, please <a href="#coordinating-committee">contact a member of the coordinating committee</a>.</p>
+<p>Rather than release a major new PPG (e.g., PPG 3, PPG 4, etc.) only every few years, <a href="https://semver.org/">semantic versioning</a> is used to release updates on a more frequent and granular scale. Versioning follows a numbering scheme with three digits (e.g., v1.0.0) as follows:</p>
+<ul>
+<li>changes at the species level or below are increments of the last digit (e.g., <a href="https://github.com/pteridogroup/ppg/releases/tag/v2.1.1">v2.1.1</a>)</li>
+<li>changes at the genus level or higher are increments of the middle digit (e.g., <a href="https://github.com/pteridogroup/ppg/releases/tag/v2.1.0">v2.1.0</a>)</li>
+<li>major changes (e.g., a wholesale revision of the classification, such as the transition from PPG I to PPG II) are increments of the first digit (e.g., <a href="https://github.com/pteridogroup/ppg/releases/tag/v2.0.0">v2.0.0</a>).</li>
+</ul>
+<p>PPG v1.0.0 is something of an exception to the above. This refers to the data as specified in PPG I <span class="citation" data-cites="ppg2016">(<a href="#ref-ppg2016" role="doc-biblioref">2016</a>)</span>, and there were no changes issued within v1 (e.g., v1.1.0). Rather, the next version was v2.0.0, the first release of PPG II <span class="citation" data-cites="ppg2026">(<a href="#ref-ppg2026" role="doc-biblioref">2026</a>)</span>.</p>
+<p>“PPG I”, “PPG II”, etc. can be used to refer to any version starting with that first digit (e.g., v1.0.0, v2.0.0, respectively). However, it is preferable in publications to reference the exact version number (and DOI) for a given version of the data (e.g., “PPG v2.1.0” instead of “PPG II”).</p>
+<p>The database maintainer (Joel Nitta) is in charge of issuing updates. The PPG community will be notified before any major updates. A DOI is provided for each version via <a href="https://zenodo.org/">Zenodo</a>.</p>
+<p>The <a href="https://github.com/pteridogroup/ppg/tree/main/data">development version</a> of the data is imported from Rhakhis nightly.</p>
 </section>
 <section id="code-of-conduct" class="level2">
 <h2 class="anchored" data-anchor-id="code-of-conduct">Code of Conduct</h2>
-<p>Anybody participating in PPG must agree to abide by the <a href="https://pteridogroup.github.io/coc.html">Code of Conduct</a>. A committee of three volunteers plus a secretary will assess any reported violations of the Code of Conduct, and will have the ability to block violators from the PPG GitHub page.</p>
-<p>The Code of Conduct committee for PPG II includes:</p>
-<ul>
-<li>Christopher Krieg (<a href="mailto:christopher.p.krieg@gmail.com">christopher.p.krieg@gmail.com</a>)</li>
-<li>Erin Sigel (<a href="mailto:Erin.Sigel@unh.edu">Erin.Sigel@unh.edu</a>)</li>
-<li>Agustina Yañez (<a href="mailto:gugu@macn.gov.ar">gugu@macn.gov.ar</a>)</li>
-<li>Eric Schuettpelz (<a href="mailto:SchuettpelzE@si.edu">SchuettpelzE@si.edu</a>), secretary</li>
-</ul>
-<p>The full Code of Conduct is available at <a href="https://pteridogroup.github.io/coc.html">https://pteridogroup.github.io/coc.html</a>.</p>
-</section>
-<section id="coordinating-committee" class="level2">
-<h2 class="anchored" data-anchor-id="coordinating-committee">Coordinating committee</h2>
-<p>The day-to-day coordination of the PPG II process is organized by:</p>
-<ul>
-<li>Joel Nitta (<a href="mailto:joelnitta@gmail.com">joelnitta@gmail.com</a>)</li>
-<li>Carl Rothfels (<a href="mailto:carl.rothfels@usu.edu">carl.rothfels@usu.edu</a>)</li>
-<li>Harald Schneider (<a href="mailto:harald@xtbg.ac.cn">harald@xtbg.ac.cn</a>)</li>
-<li>Eric Schuettpelz (<a href="mailto:schuettpelzE@si.edu">schuettpelzE@si.edu</a>)</li>
-</ul>
-<p>Please contact us with any administrative concerns or comments. If you’re interested in getting more involved, let us know!</p>
+<p>Anybody participating in PPG must agree to abide by the <a href="./coc.html">Code of Conduct</a>. Violators may be blocked from the PPG GitHub page. To report a violation, see the <a href="./coc.html#reporting-guidelines">reporting guidelines</a>.</p>
 
 
 
 </section>
-
 
 <div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-ppg2016" class="csl-entry" role="listitem">
 Pteridophyte Phylogeny Group I. 2016. <span>“A Community-Derived Classification for Extant Lycophytes and Ferns.”</span> <em>Journal of Systematics and Evolution</em> 54 (6): 563–603. <a href="https://doi.org/10.1111/jse.12229">https://doi.org/10.1111/jse.12229</a>.
 </div>
-</div></section><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
-
-<ol>
-<li id="fn1"><p>For <a href="#phase-one">Phase One</a> at least. A committee-based model may still be used for <a href="#phase-two">Phase Two</a><a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p>Infraspecific taxa will also be treated.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-</ol>
-</section></div></main> <!-- /main -->
+<div id="ref-ppg2026" class="csl-entry" role="listitem">
+Pteridophyte Phylogeny Group II. 2026. <span>“An Update of the Pteridophyte Phylogeny Group Classification for Extant Ferns and Lycophytes: PPG II.”</span> <em>Taxon</em> 76 (1): e70240. <a href="https://doi.org/10.1002/tax.70240">https://doi.org/10.1002/tax.70240</a>.
+</div>
+</div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
