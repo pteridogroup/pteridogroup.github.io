@@ -29,7 +29,7 @@ const HIGHER = [
   "class", "subclass", "order", "suborder", "family", "subfamily", "genus",
 ];
 
-// field -> display title, in table / CSV order
+// field -> display title, in CSV order (see TABLE_COLUMNS for the table)
 const COLUMNS = [
   ["scientificName", "Name"],
   ["scientificNameAuthorship", "Author"],
@@ -51,9 +51,39 @@ const COLUMNS = [
   ["parentNameUsageID", "parentNameUsageID"],
   ["modified", "Modified"],
 ];
+// Same columns in table order: "Published In" is wide, so it goes after the
+// parent name to keep the accepted name in view.
+const TABLE_COLUMNS = COLUMNS.filter(([f]) => f !== "namePublishedIn");
+TABLE_COLUMNS.splice(
+  TABLE_COLUMNS.findIndex(([f]) => f === "parentNameUsage") + 1,
+  0,
+  COLUMNS.find(([f]) => f === "namePublishedIn"),
+);
 const HIDDEN = new Set([
   "taxonID", "acceptedNameUsageID", "parentNameUsageID", "modified", ...HIGHER,
 ]);
+// Minimum column widths (px), wide enough for ca. 95-99% of the values; the
+// table scrolls sideways if they do not all fit. Longer values have a tooltip.
+const MIN_WIDTH = {
+  scientificName: 280,
+  scientificNameAuthorship: 190,
+  taxonRank: 90,
+  nomenclaturalStatus: 135,
+  namePublishedIn: 325,
+  taxonomicStatus: 115,
+  acceptedNameUsage: 280,
+  parentNameUsage: 170,
+  class: 125,
+  subclass: 125,
+  order: 125,
+  suborder: 125,
+  family: 135,
+  subfamily: 145,
+  genus: 135,
+  taxonID: 140,
+  acceptedNameUsageID: 180,
+  parentNameUsageID: 170,
+};
 const LIST_COLS = new Set(["taxonRank", "taxonomicStatus", "nomenclaturalStatus"]);
 const SEARCH_FIELDS = [
   "scientificName", "scientificNameAuthorship", "namePublishedIn",
@@ -131,7 +161,7 @@ async function main() {
   let nav = null; // {field, value, text}
   let query = "";
 
-  const columns = COLUMNS.map(([field, title]) => {
+  const columns = TABLE_COLUMNS.map(([field, title]) => {
     const col = {
       title,
       field,
@@ -147,11 +177,10 @@ async function main() {
       col.headerFilter = "input";
       col.headerFilterFunc = "like";
     }
-    if (field === "scientificName") col.minWidth = 220;
-    if (field === "namePublishedIn") col.minWidth = 200;
-    if (field === "nomenclaturalStatus") col.minWidth = 135;
-    if (field === "taxonomicStatus") col.minWidth = 115;
-    if (field === "acceptedNameUsage" || field === "parentNameUsage") col.minWidth = 120;
+    if (MIN_WIDTH[field]) col.minWidth = MIN_WIDTH[field];
+    // Keep the name in view when scrolling sideways (not on small screens,
+    // where it would take up most of the table)
+    if (field === "scientificName" && window.innerWidth >= 768) col.frozen = true;
     return col;
   });
 
@@ -159,6 +188,7 @@ async function main() {
     data: rows,
     index: "taxonID",
     columns,
+    columnDefaults: { tooltip: true },
     layout: "fitColumns",
     height: "70vh",
     pagination: true,
