@@ -87,6 +87,8 @@ Please also cite the version of the data that you used, including the version nu
 
 See the [Project Guidelines](guidelines.qmd#versioning) for details on versioning.
 
+The initial PPG database was based on Michael Hassler's [World Ferns](https://www.worldplants.de/world-ferns/ferns-and-lycophytes-list) list (thank you Michael!).
+
 ```{r}
 #| results: asis
 lines <- readr::read_lines(

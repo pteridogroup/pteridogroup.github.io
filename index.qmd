@@ -15,18 +15,23 @@ Pteridophyte Phylogeny Group II (2026) An update of the Pteridophyte Phylogeny G
 Please note that PPG II was published online 28 December 2026, but is included in the February 2027 issue.
 :::
 
-All discussion of taxonomic proposals is hosted publicly on [GitHub](https://github.com/pteridogroup/ppg/). For more information, please see the [Guide to GitHub for PPG](github.qmd).
-
 ## Participation
 
-Anybody is welcome to participate. Please read [the project guidelines](guidelines.qmd) and [contact us](guidelines.qmd#coordinating-committee) for more information if you have any questions.
+Anybody is welcome to participate. Please read [the project guidelines](guidelines.qmd) and [contact us](people.qmd#coordinating-committee) for more information if you have any questions.
+
+All discussion of taxonomic proposals is hosted publicly on [GitHub](https://github.com/pteridogroup/ppg/). For more information, please see the [Guide to GitHub for PPG](github.qmd).
+
+We also welcome help with maintaining our [reference library](https://www.zotero.org/groups/5043626/pteridogroup/library).
 
 ![PPG workshop at the XX International Botanical Congress, Madrid, Spain (2024). Photo by Cheng-Wei Chen.](images/ibc.png)
 
 ## Quick links
 
-- [PPG Taxonomy](ppg.qmd)
+- [PPG classification](ppg.qmd)
 - [PPG II paper](https://doi.org/10.1002/tax.70240)
 - [Propose a taxonomic change](https://github.com/pteridogroup/ppg/issues/new?assignees=&labels=taxonomic+proposal&template=taxonomic-proposal.yml)
 - [Browse taxonomic proposals](https://github.com/pteridogroup/ppg/issues)
 - [Browse general discussions](https://github.com/pteridogroup/ppg/discussions)
+- [PPG GitHub repo](https://github.com/pteridogroup/ppg) and [data releases](https://github.com/pteridogroup/ppg/releases)
+- [World Flora Online](https://about.worldfloraonline.org/), where the data are edited using [Rhakhis](https://list.worldfloraonline.org/rhakhis/ui/index.html) ([more information](wfo.qmd))
+- [Reference library](https://www.zotero.org/groups/5043626/pteridogroup/library) (Zotero)

@@ -21,22 +21,13 @@ Starting with PPG II, additional, incremental updates are being made on a much f
 Taxonomic decisions are made by the community in one of two ways depending on taxonomic rank: decisions at the rank of genus and above are made by community-wide vote; decisions at the rank of species and below are made by the community member(s) responsible for the genus the species belongs to ([Curators](curators.qmd)).
 The taxonomic decision-making process is **ongoing**; as long as new names are being published, PPG will consider them for use in our classification.
 
-## Relevant Websites
-
-- [The PPG website](https://pteridogroup.github.io) provides documentation about the maintenance of PPG and serves as a [user-friendly portal to the data](ppg.qmd).
-
-- [The PPG GitHub repo](https://github.com/pteridogroup/ppg) houses the [raw data](https://github.com/pteridogroup/ppg/releases) and is used as a forum for discussing [taxonomic proposals](https://github.com/pteridogroup/ppg/issues).
-
-- [World Flora Online (WFO)](https://about.worldfloraonline.org/) provides an interface to edit the data, [Rhakhis](https://list.worldfloraonline.org/rhakhis/ui/index.html).
-For more information, see the [World Flora Online section](wfo.qmd).
-
 ## Taxonomic decision-making process: genus and higher
 
 ### GitHub interface for communication and coordination
 
 PPG uses the online hosting service [GitHub](https://github.com/) to make taxonomic proposals and to comment on them, and to archive all proposals and discussion in perpetuity.
 The only requirement to use GitHub is a free account; detailed instructions are available in the [GitHub Guide](https://pteridogroup.github.io/github.html#setup).
-If any PPG members are not comfortable participating in this format, they can send proposals to any of the [PPG coordinators](#coordinating-committee), who can then post that proposal on their behalf.
+If any PPG members are not comfortable participating in this format, they can send proposals to any of the [PPG coordinators](people.qmd#coordinating-committee), who can then post that proposal on their behalf.
 
 There are two primary activities supported by our PPG GitHub site: 1) A [discussion forum](https://github.com/pteridogroup/ppg/discussions), for the discussion of any matter pteridophyte-related, including PPG organization, etc; 2) A [proposal forum](https://github.com/pteridogroup/ppg/issues) (known as "Issues" in GitHub parlance), where anyone can propose a modification to the PPG classification, and where those proposals can then be discussed.
 Voting on proposals happens after the discussion period, via a Google Forms survey circulated on the PPG mailing list.
@@ -117,36 +108,8 @@ A DOI is provided for each version via [Zenodo](https://zenodo.org/).
 
 The [development version](https://github.com/pteridogroup/ppg/tree/main/data) of the data is imported from Rhakhis nightly.
 
-## Reference Library
-
-A [Zotero library](https://www.zotero.org/groups/5043626/pteridogroup/library) is being maintained to store references relevant to PPG.
-If you are interested in helping to maintain the reference library, please [contact a member of the coordinating committee](#coordinating-committee).
-
-## Data sources
-
-Our initial database was based on Michael Hassler's [World Ferns](https://www.worldplants.de/world-ferns/ferns-and-lycophytes-list) list (thank you Michael!).
-
 ## Code of Conduct
 
-Anybody participating in PPG must agree to abide by the [Code of Conduct](https://pteridogroup.github.io/coc.html). A committee of three volunteers plus a secretary will assess any reported violations of the Code of Conduct, and will have the ability to block violators from the PPG GitHub page.
-
-The Code of Conduct committee for PPG includes:
-
-* Christopher Krieg ([christopher.p.krieg@gmail.com](mailto:christopher.p.krieg@gmail.com))
-* Erin Sigel ([Erin.Sigel@unh.edu](mailto:Erin.Sigel@unh.edu))
-* Agustina Yañez ([gugu@macn.gov.ar](mailto:gugu@macn.gov.ar))
-* Eric Schuettpelz ([SchuettpelzE@si.edu](mailto:SchuettpelzE@si.edu)), secretary
-
-The full Code of Conduct is available at [https://pteridogroup.github.io/coc.html](https://pteridogroup.github.io/coc.html).
-
-## Coordinating committee
-
-The day-to-day coordination of PPG is organized by:
-
-* Christopher Hoess
-* Joel Nitta ([joelnitta@gmail.com](mailto:joelnitta@gmail.com))
-* Carl Rothfels ([carl.rothfels@usu.edu](mailto:carl.rothfels@usu.edu))
-* Harald Schneider ([harald@xtbg.ac.cn](mailto:harald@xtbg.ac.cn))
-* Eric Schuettpelz ([schuettpelzE@si.edu](mailto:schuettpelzE@si.edu))
-
-Please contact us with any administrative concerns or comments. If you’re interested in getting more involved, let us know!
+Anybody participating in PPG must agree to abide by the [Code of Conduct](coc.qmd).
+Violators may be blocked from the PPG GitHub page.
+To report a violation, see the [reporting guidelines](coc.qmd#reporting-guidelines).

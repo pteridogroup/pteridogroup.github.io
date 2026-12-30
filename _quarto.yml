@@ -26,6 +26,8 @@ website:
         menu:
           - href: wfo.qmd
             text: World Flora Online
+          - href: people.qmd
+            text: People
           - href: coc.qmd
             text: Code of Conduct
           - href: news.qmd

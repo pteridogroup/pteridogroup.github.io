@@ -1,0 +1,31 @@
+---
+title: "People"
+toc: false
+---
+
+## Coordinating committee
+
+The day-to-day coordination of PPG is organized by (in alphabetical order by last name):
+
+* Christopher Hoess
+* Joel Nitta ([joelnitta@gmail.com](mailto:joelnitta@gmail.com))
+* Carl Rothfels ([carl.rothfels@usu.edu](mailto:carl.rothfels@usu.edu))
+* Harald Schneider ([harald@xtbg.ac.cn](mailto:harald@xtbg.ac.cn))
+* Eric Schuettpelz ([schuettpelzE@si.edu](mailto:schuettpelzE@si.edu))
+
+Please contact us with any administrative concerns or comments. If you’re interested in getting more involved, let us know!
+
+## Code of Conduct committee
+
+The members of the Code of Conduct committee, and how to contact them, are listed in the [Code of Conduct](coc.qmd#reporting-guidelines).
+
+## Curators
+
+Curators maintain the species-level data for the taxa in their areas of expertise.
+The current Curators are listed in the [ppg-curators](https://github.com/pteridogroup/ppg-curators) GitHub repo.
+To become a Curator, see the [Curator's Guide](curators.qmd).
+
+## General PPG members
+
+Anyone who studies ferns and lycophytes is welcome to become a PPG member and participate in taxonomic discussions, voting, and data curation!
+Please contact a member of the coordinating committee for more information.

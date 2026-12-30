@@ -32,7 +32,7 @@ Please remember that the PPG classification will serve a broad community, includ
 - **Do not make changes at the genus level or above.**
 Such changes may only be made through the formal [voting process](guidelines.qmd#voting).
 For example, please do not synonymize a genus or reinstate one from synonymy (moving species between accepted genera is fine).
-If you believe a higher-level change is needed, please contact a member of the [Coordinating Committee](guidelines.qmd#coordinating-committee).
+If you believe a higher-level change is needed, please contact a member of the [Coordinating Committee](people.qmd#coordinating-committee).
 
 - **Familiarize yourself with Rhakhis before editing the real data.**
 If you have not previously used Rhakhis, please begin with the [test server](#using-rhakhis) and move to the [main site](#using-rhakhis) only once you are comfortable with the interface.
@@ -42,7 +42,7 @@ If you believe [IPNI](https://www.ipni.org/) contains an error, [there is a proc
 
 - **Do not create names that have not been validly published.**
 This includes unpublished combinations (e.g., *comb. ined.* names).
-If a new combination or other nomenclatural act is needed, please contact a member of the [Coordinating Committee](guidelines.qmd#coordinating-committee).
+If a new combination or other nomenclatural act is needed, please contact a member of the [Coordinating Committee](people.qmd#coordinating-committee).
 
 - In general, **fertile allopolyploids should not be treated as hybrids**; nothotaxa should refer only to sterile hybrids.
 
