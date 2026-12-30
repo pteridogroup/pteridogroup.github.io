@@ -6,7 +6,7 @@ toc: false
 ## 2026-12-30
 
 - **PPG II is published.** The paper describing the PPG II classification is out in *Taxon*: [An update of the Pteridophyte Phylogeny Group classification for extant ferns and lycophytes: PPG II](https://doi.org/10.1002/tax.70240). PPG II recognizes 2 classes, 15 orders, 54 families, 374 genera, and 13,227 species, and is the first PPG classification to include species and nothogenera. The classification continues to be updated online; see the [PPG classification](ppg.qmd) for the latest version. Thank you to all 173 authors, from 36 countries!
-- **Guidelines updated.** Phase One is now complete. From now on, [taxonomic proposals](guidelines.qmd#guidelines-for-effective-proposals) should take the most recent PPG release as their starting point, not PPG I. The description of [version numbers](guidelines.qmd#versioning) has also been updated.
+- **Guidelines updated.** The [Project Guidelines](guidelines.qmd) have been simplified now that PPG II is published. From now on, [taxonomic proposals](guidelines.qmd#guidelines-for-effective-proposals) should take the most recent PPG release as their starting point, not PPG I. The description of [version numbers](guidelines.qmd#versioning) has also been updated.
 
 ## 2026-11-07
 

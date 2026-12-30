@@ -3,20 +3,23 @@ title: "Project Guidelines"
 author: "PPG Coordinating Committee"
 toc: true
 date: "2023-05-09"
+date-modified: "2026-12-30"
 bibliography: references.yaml
 ---
 
 ## Overview and philosophy
 
-The goal of PPG is to provide a classification for ferns and lycophytes based on the consensus of the scientists studying these plants to be used by anyone who needs a reliable source of such information, including, but not limited to, researchers, professionals, and members of the general public.
+The goal of PPG is to provide a classification of ferns and lycophytes based on the consensus of the scientists who study them.
+It is for anyone who needs a reliable source of such information, including researchers, conservationists, local
+botanists, curators, teachers, horticulturists, and the general public.
 
-The first PPG classification, PPG I, was published in 2016 and treated taxa at the level of genus and higher [@ppg2016] .
+The first PPG classification, PPG I, was published in 2016 and treated taxa at the level of genus and higher [@ppg2016].
 PPG was then updated 10 years later with PPG II, which treats all taxa, including species [@ppg2026].
 
-Starting with PPG II, additional, incremental updates are being made on a much faster timescale (see [Versioning](#versioning)), so users can expect to have access to the most up-to-date version of the taxonomy within days instead of years.
+Starting with PPG II, additional, incremental updates are being made on a much faster timescale (see [Versioning](#versioning)), so users can expect to have access to the most up-to-date version of the taxonomy within, e.g., days to weeks instead of years.
 
-Taxonomic decisions are made by the community in one of two ways depending on taxonomic rank: decisions at the rank of genus and above are made by community-wide vote; decisions at the rank of species and below are made by the community member(s) responsible for the genus that species belongs to (Curators).
-The taxonomic decision-making process is **on-going**; as long as new names are being published, PPG will consider them for use in our classification.
+Taxonomic decisions are made by the community in one of two ways depending on taxonomic rank: decisions at the rank of genus and above are made by community-wide vote; decisions at the rank of species and below are made by the community member(s) responsible for the genus the species belongs to ([Curators](curators.qmd)).
+The taxonomic decision-making process is **ongoing**; as long as new names are being published, PPG will consider them for use in our classification.
 
 ## Relevant Websites
 
@@ -27,11 +30,11 @@ The taxonomic decision-making process is **on-going**; as long as new names are 
 - [World Flora Online (WFO)](https://about.worldfloraonline.org/) provides an interface to edit the data, [Rhakhis](https://list.worldfloraonline.org/rhakhis/ui/index.html).
 For more information, see the [World Flora Online section](wfo.qmd).
 
-## Taxonomic decision making process: genus and higher
+## Taxonomic decision-making process: genus and higher
 
 ### GitHub interface for communication and coordination
 
-PPG uses the online hosting service [GitHub](https://github.com/) to make taxonomic proposals and to comment on them, and additionally archive all proposals and discussion in perpetuity.
+PPG uses the online hosting service [GitHub](https://github.com/) to make taxonomic proposals and to comment on them, and to archive all proposals and discussion in perpetuity.
 The only requirement to use GitHub is a free account; detailed instructions are available in the [GitHub Guide](https://pteridogroup.github.io/github.html#setup).
 If any PPG members are not comfortable participating in this format, they can send proposals to any of the [PPG coordinators](#coordinating-committee), who can then post that proposal on their behalf.
 
@@ -48,16 +51,18 @@ With that goal in mind, please follow these guidelines (**if a proposal does not
 Similarly, all supporting studies should be published.
 For example, if one is advocating for a name change based upon the non-monophyly of a currently recognized taxon, the phylogeny demonstrating non-monophyly needs to be published.
 2. **Each proposal should take the [most recent PPG release](ppg.qmd) as the starting point** (i.e., only _changes_ to the current version of PPG should be proposed).
-3. Proposals to recognize nothotaxa should only be made if the parent taxa are already recognized.
-4. Each proposal should be cohesive and self-contained—try to avoid compound proposals where possible.
+3. **Monophyly is a primary criterion for taxon acceptance.**
+Non-monophyletic taxa are only recognized (and flagged as such) when no exclusively monophyletic treatment is available (e.g., taxa that have not been subject to phylogenetic analysis, etc.).
+4. Proposals to recognize nothotaxa should only be made if the parent taxa are already recognized.
+5. Each proposal should be cohesive and self-contained—try to avoid compound proposals where possible.
 Proposing a different set of genera within a family, for example, would be appropriate because the new generic circumscriptions depend on each other.
 However, proposing the recognition of two unrelated generic treatments should be done with two separate proposals.
-5. Anyone is welcome to make a proposal for any taxon, but it would be collegial to allow the researchers most closely associated with the name change "first dibs", so to speak.
+6. Anyone is welcome to make a proposal for any taxon, but it would be collegial to allow the researchers most closely associated with the name change "first dibs", so to speak.
 These people are also probably in the best position to write a comprehensive proposal.
-6. Each proposal should be comprehensive: it should include all relevant details to allow other PPG members to make an informed decision about the proposal.
+7. Each proposal should be comprehensive: it should include all relevant details to allow other PPG members to make an informed decision about the proposal.
 Those details include summaries (with citations) of the arguments supporting a particular proposal, and, ideally, a discussion of the main counter arguments.
 Take the time to write a comprehensive proposal the first time, so that there is no need to mention additional information during the discussion—the proposal itself should ideally contain all the information that PPG members need to come to a conclusion.
-7. **Please only submit proposals that you personally think deserve recognition in PPG and can vouch for during the discussion.**
+8. **Please only submit proposals that you personally think deserve recognition in PPG and can vouch for during the discussion.**
 It is not necessary to submit a proposal simply because it is a nomenclaturally valid alternative.
 There are countless alternative ways to devise the taxonomy; we should only spend our time voting on those that our members feel are worthy of recognition.
 If you don't feel strongly either way about a particular taxonomic treatment but would like to ask what others think, please start a [discussion](https://github.com/pteridogroup/ppg/discussions).
@@ -79,13 +84,14 @@ After each proposal has been available for discussion for one month, a vote will
 This vote will only be available to PPG members (people on the PPG mailing list), and will be administered with Google Forms (for those unable to access Google Forms a separate ballot will be sent by email).
 Voting will commence on the 1st of the month following the discussion period and close on the last day of that month.
 After each vote, the final results will be posted to the proposal, and the vote itself will be archived.
-All proposals receiving >⅔ of the votes will be deemed accepted by the PPG community.
+All proposals receiving at least ⅔ of the votes will be deemed accepted by the PPG community.
 
-## Taxonomic decision making process: species and below
+## Taxonomic decision-making process: species and below
 
-The number of taxonomic changes needed at the species level far exceed the amount that can be reasonably debated and voted upon by the whole PPG community.
+The number of taxonomic changes needed at the species level far exceeds the number that can be reasonably debated and voted upon by the whole PPG community.
 
 Therefore, PPG members adopt individual taxa (e.g., genera) with which they have expertise and take on responsibility for maintaining the species-level data for those taxa; these members are referred to as "Curators".
+If Curators disagree about a species-level treatment and cannot resolve it through discussion, the decision is put to a community-wide [vote](#voting).
 
 All editing of the data takes place on [World Flora Online](wfo.qmd)'s online taxonomic database editing system, [Rhakhis](https://list.worldfloraonline.org/rhakhis/ui/index.html).
 
@@ -109,6 +115,8 @@ The database maintainer (Joel Nitta) is in charge of issuing updates.
 The PPG community will be notified before any major updates.
 A DOI is provided for each version via [Zenodo](https://zenodo.org/).
 
+The [development version](https://github.com/pteridogroup/ppg/tree/main/data) of the data is imported from Rhakhis nightly.
+
 ## Reference Library
 
 A [Zotero library](https://www.zotero.org/groups/5043626/pteridogroup/library) is being maintained to store references relevant to PPG.
@@ -122,7 +130,7 @@ Our initial database was based on Michael Hassler's [World Ferns](https://www.wo
 
 Anybody participating in PPG must agree to abide by the [Code of Conduct](https://pteridogroup.github.io/coc.html). A committee of three volunteers plus a secretary will assess any reported violations of the Code of Conduct, and will have the ability to block violators from the PPG GitHub page.
 
-The Code of Conduct committee for PPG II includes:
+The Code of Conduct committee for PPG includes:
 
 * Christopher Krieg ([christopher.p.krieg@gmail.com](mailto:christopher.p.krieg@gmail.com))
 * Erin Sigel ([Erin.Sigel@unh.edu](mailto:Erin.Sigel@unh.edu))

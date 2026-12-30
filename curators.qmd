@@ -6,8 +6,8 @@ date: "2026-02-03"
 bibliography: references.yaml
 ---
 
-Starting with PPG II, the PPG classification [extends to the species and infraspecific levels](guidelines.qmd#phase-two). 
-However, there are too many such taxa to broadly apply our [proposal and voting system](guidelines.qmd#phase-one). 
+Starting with PPG II, the PPG classification [extends to the species and infraspecific levels](guidelines.qmd#taxonomic-decision-making-process-species-and-below). 
+However, there are too many such taxa to broadly apply our [proposal and voting system](guidelines.qmd#taxonomic-decision-making-process-genus-and-higher). 
 Instead, we seek volunteers from PPG to curate individual taxa in their areas of expertise (**Curators**).
 
 For their adopted taxa, Curators are responsible for:
