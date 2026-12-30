@@ -1,6 +1,5 @@
 ---
 title: "Project Guidelines"
-subtitle: "or, *Guidelines for the formulation of the PPG II (and onwards) classification of extant ferns and lycophytes*"
 author: "PPG Coordinating Committee"
 toc: true
 date: "2023-05-09"
@@ -9,20 +8,15 @@ bibliography: references.yaml
 
 ## Overview and philosophy
 
-The PPG I [-@ppg2016] classification has been a valuable resource for users of fern and lycophyte taxonomy, including researchers, professionals, and members of the general public.
-However, we have made considerable gains in our understanding of fern and lycophyte systematics since 2016, and so an update was warranted.
-This update is occurring in two phases.
-In **[Phase One](#phase-one)**, we developed an updated fern and lycophyte classification at the rank of genus and above—effectively a direct update to PPG I. This phase culminated in the publication of PPG II [-@ppg2026].
-In **[Phase Two](#phase-two)**, which is ongoing, we are expanding and refining our classification at the species rank, with the aim of maintaining a full list of extant fern and lycophyte species.
+The goal of PPG is to provide a classification for ferns and lycophytes based on the consensus of the scientists studying these plants to be used by anyone who needs a reliable source of such information, including, but not limited to, researchers, professionals, and members of the general public.
 
-As with the original PPG, we aspire to be inclusive, community-driven, and consensus-oriented.
-**Monophyly is a primary criterion for taxon acceptance**; non-monophyletic taxa may be recognized (and flagged as such) when no exclusively monophyletic treatment is available (e.g., taxa that have not been subject to phylogenetic analysis, etc.).
+The first PPG classification, PPG I, was published in 2016 and treated taxa at the level of genus and higher [@ppg2016] .
+PPG was then updated 10 years later with PPG II, which treats all taxa, including species [@ppg2026].
 
-Based on our experiences with PPG I, and due to the greatly expanded scope of PPG II, we are opting for some changes to our process.
-First and foremost, **we are moving our discussion and proposal platform away from deliberation over email to a PPG-wide GitHub-based platform** (described [below](#github-interface-for-communication-and-coordination); see also the [GitHub Guide](https://pteridogroup.github.io/github.html)).
-This platform will allow all PPG members to contribute to any discussion or proposal, and will archive those discussions in perpetuity.
-Secondly, in conjunction with this new platform, we are moving away from the committee-based model^[For [Phase One](#phase-one) at least. A committee-based model may still be used for [Phase Two](#phase-two)] (each committee made a proposal for the classification of their focal taxon, and those proposals were then voted upon by the full PPG community).
-Instead, **each proposal will have a period of open discussion, and then we will have a direct vote by the PPG membership**: proposals will be adopted if at least ⅔ of the votes are in favor.
+Starting with PPG II, additional, incremental updates are being made on a much faster timescale (see [Versioning](#versioning)), so users can expect to have access to the most up-to-date version of the taxonomy within days instead of years.
+
+Taxonomic decisions are made by the community in one of two ways depending on taxonomic rank: decisions at the rank of genus and above are made by community-wide vote; decisions at the rank of species and below are made by the community member(s) responsible for the genus that species belongs to (Curators).
+The taxonomic decision-making process is **on-going**; as long as new names are being published, PPG will consider them for use in our classification.
 
 ## Relevant Websites
 
@@ -33,25 +27,16 @@ Instead, **each proposal will have a period of open discussion, and then we will
 - [World Flora Online (WFO)](https://about.worldfloraonline.org/) provides an interface to edit the data, [Rhakhis](https://list.worldfloraonline.org/rhakhis/ui/index.html).
 For more information, see the [World Flora Online section](wfo.qmd).
 
-## Phase One
-
-The goal of Phase One was to update the PPG I [-@ppg2016] genus-and-above classification of ferns and lycophytes.
-
-### Products
-
-The primary product of Phase One is a peer-reviewed publication, PPG II [-@ppg2026], with all PPG contributors included as authors, similar to PPG I [-@ppg2016].
-PPG II also includes elements of Phase Two, such as a classification that extends to the species level.
-The data are [available online](https://github.com/pteridogroup/ppg/releases) in a standard format ([Darwin Core](https://dwc.tdwg.org/terms/#taxon)).
-PPG II also differs from PPG I in its [decision-making process](#voting), and it includes links to proposals for taxonomic alternatives that did not pass.
+## Taxonomic decision making process: genus and higher
 
 ### GitHub interface for communication and coordination
 
-PPG is maintained communally using the online hosting service GitHub, which provides all PPG members the opportunity to make proposals and to comment on them, and additionally archives all proposals and discussion in perpetuity.
-GitHub is easy to use, the only requirement being that each participant needs to create a free account; detailed instructions are available in the [GitHub Guide](https://pteridogroup.github.io/github.html#setup).
+PPG uses the online hosting service [GitHub](https://github.com/) to make taxonomic proposals and to comment on them, and additionally archive all proposals and discussion in perpetuity.
+The only requirement to use GitHub is a free account; detailed instructions are available in the [GitHub Guide](https://pteridogroup.github.io/github.html#setup).
 If any PPG members are not comfortable participating in this format, they can send proposals to any of the [PPG coordinators](#coordinating-committee), who can then post that proposal on their behalf.
 
 There are two primary activities supported by our PPG GitHub site: 1) A [discussion forum](https://github.com/pteridogroup/ppg/discussions), for the discussion of any matter pteridophyte-related, including PPG organization, etc; 2) A [proposal forum](https://github.com/pteridogroup/ppg/issues) (known as "Issues" in GitHub parlance), where anyone can propose a modification to the PPG classification, and where those proposals can then be discussed.
-Voting on proposals will happen after the discussion period, via a Google Forms survey circulated on the PPG mailing list.
+Voting on proposals happens after the discussion period, via a Google Forms survey circulated on the PPG mailing list.
 
 ### Guidelines for effective proposals
 
@@ -59,9 +44,9 @@ Much of the success of PPG depends on PPG members making clear and informative p
 For example, we want to avoid a set of similar proposals that differ only in their argumentation while proposing the same or similar changes.
 With that goal in mind, please follow these guidelines (**if a proposal does not meet at least the first two guidelines below it may be removed from consideration without a vote**):
 
-1. **Any higher-level taxon (genus and above) proposed for recognition needs to be published** (taxa "in press", etc., are not allowed).
+1. **Any taxon proposed for recognition needs to be validly published following the International Code of Nomenclature for Algae, Fungi, and Plants** (taxa "in press", etc., are not allowed).
 Similarly, all supporting studies should be published.
-For example, if one is advocating for a name change based upon the non-monophyly of a taxon recognized in PPG, the phylogeny demonstrating non-monophyly needs to be published.
+For example, if one is advocating for a name change based upon the non-monophyly of a currently recognized taxon, the phylogeny demonstrating non-monophyly needs to be published.
 2. **Each proposal should take the [most recent PPG release](ppg.qmd) as the starting point** (i.e., only _changes_ to the current version of PPG should be proposed).
 3. Proposals to recognize nothotaxa should only be made if the parent taxa are already recognized.
 4. Each proposal should be cohesive and self-contained—try to avoid compound proposals where possible.
@@ -96,53 +81,42 @@ Voting will commence on the 1st of the month following the discussion period and
 After each vote, the final results will be posted to the proposal, and the vote itself will be archived.
 All proposals receiving >⅔ of the votes will be deemed accepted by the PPG community.
 
-### Data sources
+## Taxonomic decision making process: species and below
 
-Our initial database is based on Michael Hassler's [World Ferns](https://www.worldplants.de/world-ferns/ferns-and-lycophytes-list) list (thank you Michael!). Joel Nitta [has written a script](https://github.com/pteridogroup/ppg-import) that converts this list into Darwin Core format. Note that this database includes various changes relative to PPG I [-@ppg2016] made by Michael, but none of these will be considered official until they have been approved via the process outlined [above](#voting).
+The number of taxonomic changes needed at the species level far exceed the amount that can be reasonably debated and voted upon by the whole PPG community.
 
-As of 2025-06, the data have been imported into [World Flora Online](https://about.worldfloraonline.org/) and are maintained using their online taxonomic database editor, [Rhakhis](https://list.worldfloraonline.org/rhakhis/ui/index.html).
+Therefore, PPG members adopt individual taxa (e.g., genera) with which they have expertise and take on responsibility for maintaining the species-level data for those taxa; these members are referred to as "Curators".
 
-## Phase Two
+All editing of the data takes place on [World Flora Online](wfo.qmd)'s online taxonomic database editing system, [Rhakhis](https://list.worldfloraonline.org/rhakhis/ui/index.html).
 
-The major difference between Phase One and Phase Two is that Phase One is at the genus (and higher) level, whereas Phase Two is at the species (and higher) level^[Infraspecific taxa will also be treated.].
-
-Note that the proposal and voting process initiated during Phase One will continue indefinitely, regardless of the start of Phase Two.
-
-### Intended products
-
-The primary product of Phase Two will be a database of species for each of the higher taxa recognized as a result of Phase One.
-In addition, we anticipate one other paper, led by Joel Nitta, describing the bioinformatic tools that we will use in the production of PPG II.
-
-### Process
-
-We anticipate that the number of taxonomic changes needed at the species level will far exceed the amount that can be reasonably debated and voted upon by the whole PPG community as was done during Phase I.
-
-Therefore, during Phase II, PPG members will adopt individual taxa (e.g., genera) with which they have expertise and take on responsibility for maintaining the species-level data for those taxa.
-
-All editing of the data will take place on [World Flora Online](wfo.qmd)'s online taxonomic database editing system, [Rhakhis](https://list.worldfloraonline.org/rhakhis/ui/index.html).
-
-If you wish to participate in Phase II, please see the [Curator's Guide](curators.qmd).
+If you wish to help maintain the species-level data, please see the [Curator's Guide](curators.qmd).
 
 ## Versioning
 
-We anticipate ongoing updates to the taxonomic database.
-Therefore, rather than release a major new PPG (e.g., PPG 3, PPG 4, etc.) only every few years, [semantic versioning](https://semver.org/) will be used to release updates on a more frequent and granular scale.
-Versioning will follow a numbering scheme with three digits (e.g., v1.0.0) where changes at the species level or below are increments of the last digit (e.g., [v2.1.1](https://github.com/pteridogroup/ppg/releases/tag/v2.1.1)), changes at the genus level or higher are increments of the middle digit (e.g., [v2.1.0](https://github.com/pteridogroup/ppg/releases/tag/v2.1.0)), and major changes (e.g., a wholesale revision of the classification, such as the transition from PPG I to PPG II) are increments of the first digit (e.g., [v2.0.0](https://github.com/pteridogroup/ppg/releases/tag/v2.0.0)).
+Rather than release a major new PPG (e.g., PPG 3, PPG 4, etc.) only every few years, [semantic versioning](https://semver.org/) is used to release updates on a more frequent and granular scale.
+Versioning follows a numbering scheme with three digits (e.g., v1.0.0) as follows: 
 
-PPG v1.0.0 is something of an exception to the above. This refers to the data as specified in PPG I [-@ppg2016], and we have no intention of issuing changes within v1 (e.g., v1.1.0). Rather, the next version was v2.0.0, the first release of PPG II [-@ppg2026].
+- changes at the species level or below are increments of the last digit (e.g., [v2.1.1](https://github.com/pteridogroup/ppg/releases/tag/v2.1.1))
+- changes at the genus level or higher are increments of the middle digit (e.g., [v2.1.0](https://github.com/pteridogroup/ppg/releases/tag/v2.1.0))
+- major changes (e.g., a wholesale revision of the classification, such as the transition from PPG I to PPG II) are increments of the first digit (e.g., [v2.0.0](https://github.com/pteridogroup/ppg/releases/tag/v2.0.0)).
 
-"PPG I", "PPG II", etc. can be used to refer to any version starting with that first digit (e.g., v1.0.0, v2.0.0, respectively). However, it will be preferable in publications to reference the exact version number (and DOI) for a given version of the data (e.g., "PPG v2.1.0" instead of "PPG II").
+PPG v1.0.0 is something of an exception to the above. This refers to the data as specified in PPG I [-@ppg2016], and there were no changes issued within v1 (e.g., v1.1.0). Rather, the next version was v2.0.0, the first release of PPG II [-@ppg2026].
 
-The database maintainer (currently Joel Nitta) will be in charge of issuing updates.
+"PPG I", "PPG II", etc. can be used to refer to any version starting with that first digit (e.g., v1.0.0, v2.0.0, respectively).
+However, it is preferable in publications to reference the exact version number (and DOI) for a given version of the data (e.g., "PPG v2.1.0" instead of "PPG II").
+
+The database maintainer (Joel Nitta) is in charge of issuing updates.
 The PPG community will be notified before any major updates.
-Changes at the genus level or higher will only be included in updates if they have been approved by the [voting system](#voting).
-Changes at the species level or below are made by [Curators](curators.qmd) and do not normally require a vote.
-A DOI will be provided for each version via [Zenodo](https://zenodo.org/).
+A DOI is provided for each version via [Zenodo](https://zenodo.org/).
 
 ## Reference Library
 
 A [Zotero library](https://www.zotero.org/groups/5043626/pteridogroup/library) is being maintained to store references relevant to PPG.
 If you are interested in helping to maintain the reference library, please [contact a member of the coordinating committee](#coordinating-committee).
+
+## Data sources
+
+Our initial database was based on Michael Hassler's [World Ferns](https://www.worldplants.de/world-ferns/ferns-and-lycophytes-list) list (thank you Michael!).
 
 ## Code of Conduct
 
