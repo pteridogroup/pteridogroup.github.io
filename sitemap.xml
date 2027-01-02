@@ -1,51 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://pteridogroup.github.io/news.html</loc>
-    <lastmod>2027-01-01T05:55:24.965Z</lastmod>
-  </url>
-  <url>
-    <loc>https://pteridogroup.github.io/curators.html</loc>
-    <lastmod>2027-01-01T05:55:24.922Z</lastmod>
-  </url>
-  <url>
-    <loc>https://pteridogroup.github.io/coc.html</loc>
-    <lastmod>2027-01-01T05:55:24.922Z</lastmod>
-  </url>
-  <url>
-    <loc>https://pteridogroup.github.io/wfo.html</loc>
-    <lastmod>2027-01-01T05:55:24.967Z</lastmod>
-  </url>
-  <url>
-    <loc>https://pteridogroup.github.io/resolve.html</loc>
-    <lastmod>2027-01-01T05:55:24.967Z</lastmod>
-  </url>
-  <url>
-    <loc>https://pteridogroup.github.io/ppg.html</loc>
-    <lastmod>2027-01-01T05:55:24.965Z</lastmod>
-  </url>
-  <url>
-    <loc>https://pteridogroup.github.io/people.html</loc>
-    <lastmod>2027-01-01T05:55:24.965Z</lastmod>
-  </url>
-  <url>
-    <loc>https://pteridogroup.github.io/index.html</loc>
-    <lastmod>2027-01-01T05:55:24.965Z</lastmod>
-  </url>
-  <url>
     <loc>https://pteridogroup.github.io/github.html</loc>
-    <lastmod>2027-01-01T05:55:24.923Z</lastmod>
-  </url>
-  <url>
-    <loc>https://pteridogroup.github.io/databrowser.html</loc>
-    <lastmod>2027-01-01T05:55:24.923Z</lastmod>
+    <lastmod>2027-01-02T05:25:10.791Z</lastmod>
   </url>
   <url>
     <loc>https://pteridogroup.github.io/guidelines.html</loc>
-    <lastmod>2027-01-01T05:55:24.923Z</lastmod>
+    <lastmod>2027-01-02T05:25:10.792Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pteridogroup.github.io/index.html</loc>
+    <lastmod>2027-01-02T05:25:10.828Z</lastmod>
   </url>
   <url>
     <loc>https://pteridogroup.github.io/world-ferns.html</loc>
-    <lastmod>2027-01-01T05:55:24.967Z</lastmod>
+    <lastmod>2027-01-02T05:25:10.830Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pteridogroup.github.io/coc.html</loc>
+    <lastmod>2027-01-02T05:25:10.791Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pteridogroup.github.io/wfo.html</loc>
+    <lastmod>2027-01-02T05:25:10.830Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pteridogroup.github.io/ppg.html</loc>
+    <lastmod>2027-01-02T05:25:10.828Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pteridogroup.github.io/databrowser.html</loc>
+    <lastmod>2027-01-02T05:25:10.791Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pteridogroup.github.io/curators.html</loc>
+    <lastmod>2027-01-02T05:25:10.791Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pteridogroup.github.io/news.html</loc>
+    <lastmod>2027-01-02T05:25:10.828Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pteridogroup.github.io/people.html</loc>
+    <lastmod>2027-01-02T05:25:10.828Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pteridogroup.github.io/resolve.html</loc>
+    <lastmod>2027-01-02T05:25:10.829Z</lastmod>
   </url>
 </urlset>
